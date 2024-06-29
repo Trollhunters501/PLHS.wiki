@@ -73,3 +73,31 @@ The functions and event registration is the div tag and to call functions is the
 <textarea><include><arg id="arg1"/></include></textarea>
 </div>
 ```
+
+# Strings (textarea, include)
+This tag is for strings in HTML+ and if you want to add text from tag use the include tag.
+
+# Call Java in HTML+(java)
+Export Java classes in a tag that you define example:
+```html
+<java>java.lang.System</java>
+<!--or-->
+<java packages>lib.by.pom.maven</java>
+<!--or-->
+<java src="https://example.com/test.jar">test.Java.Class</java>
+```
+# For(for)
+This tag is the same as JavaScript's for!
+
+Condition equals JavaScript, To establish the condition, the cond attr is necessary.
+
+Example:
+```html
+<tag type="global" name="testf"><map><add><textarea>Hello!</textarea></add><add>Hello2!</add></map></tag>
+<tag type="global" name="text"><textarea/></tag>
+<for cond="var i in testf">
+  <tagupdat name="text" logic="+="><testf/><map>i</map></tagupdat>
+</for>
+<!--text Returned "Hello!Hello2!"-->
+```
+# If(if, else, elseIf)
