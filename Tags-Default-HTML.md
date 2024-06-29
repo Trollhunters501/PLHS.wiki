@@ -70,5 +70,6 @@ The functions and event registration is the div tag and to call functions is the
 <!--With arguments works on tag and standalone-->
 <div args="arg1, arg2">
 <!--code...-->
+<textarea><include><arg id="arg1"/></include></textarea>
 </div>
 ```
