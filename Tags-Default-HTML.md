@@ -20,6 +20,6 @@ Types: global, local, const
 <tag type="global" name="testmap"><map>
 <textarea>hey</textarea><add/><textarea>hey2</textarea>
 </map></tag>
-<p><include><testmap><map>0</map></include></p>
+<p><include><testmap/><map>0</map></include></p>
 <!--or more-->
 ```
