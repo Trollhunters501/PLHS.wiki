@@ -101,3 +101,86 @@ Example:
 <!--text Returned "Hello!Hello2!"-->
 ```
 # If(if, else, elseIf)
+## if
+In this tag you need an attr called cond and it is equal to the JS conditions and you can also use tags that you created when comparing
+
+Example:
+```html
+<tag type="global" name="test"><textarea>Hey</textarea></tag>
+<if cond="test == 'Hey'">
+  <textarea>Hello!</textarea>
+</if>
+```
+
+## else
+This tag only works within an if and the tags placed after it will be executed if it is not equal to the if or elseIf condition.
+
+Example:
+```html
+<tag type="global" name="test"><textarea>Hey</textarea></tag>
+<if cond="test == 'Hey'">
+  <textarea>Hello!</textarea>
+  <else/>
+  <textarea>No hello!</textarea>
+</if>
+```
+
+## elseIf
+This label is in case the main if does not match, but if you want to add another if of the same variable and this label can also be placed as many times as you want, unlike else, which can only be placed Can once that if the else goes to the end if it exists.
+
+Example:
+```html
+<tag type="global" name="test"><textarea>Hey</textarea></tag>
+<if cond="test == 'Hey'">
+  <textarea>Hello!</textarea>
+  <elseIf cond="test == 'no'"/>
+  <textarea>No hello!</textarea>
+</if>
+```
+
+## Example all together
+```html
+<tag type="global" name="test"><textarea>Hey</textarea></tag>
+<if cond="test == 'Hey'">
+  <!--code..-->
+  <elseIf cond="test == 'no'"/>
+  <!--code...-->
+  <else/>
+  <!--code..-->
+</if>
+```
+
+# Endline (endline)
+This tag is used at the end of some tags (if they are the last on the line) except in (p, tag, tagupdat, div, for, if, switch case, trycatch, return, And everything head) Example:
+```html
+<server func json="getLogger().info"><textarea>hello</textarea></server><endline/>
+```
+
+# SwitchCase (switch, case, default)
+How he explains it is a SwitchCase in Html+ not exists break tag, an example:
+```html
+<!--tag = arg-->
+<switch arg="server.getName()">
+  <case match="Nukkit">
+    <server func json"getLogger().info"><textarea>hey</textarea></server><endline/>
+  </case>
+  <default>
+  <server func json"getLogger().info"><textarea>no</textarea></server><endline/>
+  </default>
+</switch>
+```
+
+# Try catch finally (try catch, finally)
+This does the same thing as a try catch or try catch finally in JS example:
+```html
+<try>
+  <p>hey!</>
+  <catch type="error"/>
+  <p>error! <include><error/></include></p>
+  <finally/>
+  <!--code...-->
+</try>
+```
+
+# Line break(br)
+Just put it in a string(textarea) without putting the include tag.
