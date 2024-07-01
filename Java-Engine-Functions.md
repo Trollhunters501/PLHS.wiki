@@ -1,7 +1,7 @@
 # Create Instance
-Only import all HTML+ packages:
+Only import all PLHS packages:
 ```java
-import Creadores.Program.HTMLP.*;
+import Creadores.Program.PLHS.*;
 ```
 And create Instance by Engine class:
 ```java
@@ -21,11 +21,11 @@ eng.put("testTag", System.class);
 
 # eval
 ## How use?
-Run HTML+ code, but you must catch the exception in case of ExceptionHTMLP.
+Run PLHS code, but you must catch the exception in case of PLHS.
 ```java
 try{
-  eng.eval("<htmlp><head><title>Test Code</title></head><body><!--code...--></body></htmlp>");
-}catch(ExceptionHTMLP e){
+  eng.eval("<plhs><head><title>Test Code</title></head><body><!--code...--></body></plhs>");
+}catch(ExceptionPLHS e){
   e.printStackTrace();
 }
 ```
@@ -37,6 +37,6 @@ public Object eval(Reader code);
 
 public Object eval(File code);
 ```
-Files type .htmlp
+Files type .plhs
 
 String it is a url or code.
