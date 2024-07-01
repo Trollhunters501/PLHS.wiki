@@ -75,9 +75,9 @@ The functions and event registration is the div tag and to call functions is the
 ```
 
 # Strings (textarea, include)
-This tag is for strings in HTML+ and if you want to add text from tag use the include tag.
+This tag is for strings in PLHS and if you want to add text from tag use the include tag.
 
-# Call Java in HTML+(java)
+# Call Java in PLHS(java)
 Export Java classes in a tag that you define example:
 ```html
 <java>java.lang.System</java>
@@ -151,13 +151,13 @@ Example:
 ```
 
 # Endline (endline)
-This tag is used at the end of some tags (if they are the last on the line) except in (p, tag, tagupdat, div, for, if, switch case, trycatch, return, And everything head) Example:
+This tag is used at the end of some tags (if they are the last on the line) except in (tag, tagupdat, div, for, if, switch case, trycatch, return, And everything head) Example:
 ```html
 <server func json="getLogger().info"><textarea>hello</textarea></server><endline/>
 ```
 
 # SwitchCase (switch, case, default)
-How he explains it is a SwitchCase in Html+ not exists break tag, an example:
+How he explains it is a SwitchCase in PLHS not exists break tag, an example:
 ```html
 <!--tag = arg-->
 <switch arg="server.getName()">
