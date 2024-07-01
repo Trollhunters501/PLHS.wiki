@@ -100,6 +100,17 @@ Example:
 </for>
 <!--text Returned "Hello!Hello2!"-->
 ```
+
+# While(while)
+In this tag you need an attr called cond and it is equal to the JS conditions and you can also use tags that you created when comparing
+
+Example:
+```html
+<while cond="true">
+  <!--code..-->
+</while>
+```
+
 # If(if, else, elseIf)
 ## if
 In this tag you need an attr called cond and it is equal to the JS conditions and you can also use tags that you created when comparing
