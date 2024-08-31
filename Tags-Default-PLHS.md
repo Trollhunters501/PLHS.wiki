@@ -42,7 +42,7 @@ This returns the divs or java functions, for example:
 Example:
 
 ```html
-<iframe src="https://example.com/code.htmlp"></iframe>
+<iframe src="https://example.com/code.plhs"></iframe>
 ```
 This tag does not need an endline!
 
