@@ -38,7 +38,7 @@ This returns the divs or java functions, for example:
 <return tag="nametag"/>
 ```
 
-# Load HTML+ code on a web server (iframe)
+# Load PLHS code on a web server (iframe)
 Example:
 
 ```html
